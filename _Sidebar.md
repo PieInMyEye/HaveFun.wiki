@@ -1,0 +1,1 @@
+This is HaveFun custom SideBar.
